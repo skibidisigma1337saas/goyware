@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Dll1\\x64\\Release\\cs2_camera_debug.cpp.obj.dt.obj",
+            "outputs": [
+                "Dll1\\x64\\Release\\cs2_camera_debug.cpp.obj.dt.module.json",
+                "Dll1\\x64\\Release\\cs2_camera_debug.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

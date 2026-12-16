@@ -1,0 +1,15 @@
+C:\Users\SystemX\Downloads\projects\Dll1\core\logger.cpp;C:\Users\SystemX\Downloads\projects\Dll1\Dll1\x64\Release\logger.obj
+C:\Users\SystemX\Downloads\projects\Dll1\core\memory.cpp;C:\Users\SystemX\Downloads\projects\Dll1\Dll1\x64\Release\memory.obj
+C:\Users\SystemX\Downloads\projects\Dll1\cs2_camera_debug.cpp;C:\Users\SystemX\Downloads\projects\Dll1\Dll1\x64\Release\cs2_camera_debug.obj
+C:\Users\SystemX\Downloads\projects\Dll1\features\aimbot.cpp;C:\Users\SystemX\Downloads\projects\Dll1\Dll1\x64\Release\aimbot.obj
+C:\Users\SystemX\Downloads\projects\Dll1\features\chams.cpp;C:\Users\SystemX\Downloads\projects\Dll1\Dll1\x64\Release\chams.obj
+C:\Users\SystemX\Downloads\projects\Dll1\features\entities.cpp;C:\Users\SystemX\Downloads\projects\Dll1\Dll1\x64\Release\entities.obj
+C:\Users\SystemX\Downloads\projects\Dll1\features\esp.cpp;C:\Users\SystemX\Downloads\projects\Dll1\Dll1\x64\Release\esp.obj
+C:\Users\SystemX\Downloads\projects\Dll1\hooks\hooks.cpp;C:\Users\SystemX\Downloads\projects\Dll1\Dll1\x64\Release\hooks.obj
+C:\Users\SystemX\Downloads\projects\Dll1\imgui.cpp;C:\Users\SystemX\Downloads\projects\Dll1\Dll1\x64\Release\imgui.obj
+C:\Users\SystemX\Downloads\projects\Dll1\imgui_draw.cpp;C:\Users\SystemX\Downloads\projects\Dll1\Dll1\x64\Release\imgui_draw.obj
+C:\Users\SystemX\Downloads\projects\Dll1\imgui_impl_dx11.cpp;C:\Users\SystemX\Downloads\projects\Dll1\Dll1\x64\Release\imgui_impl_dx11.obj
+C:\Users\SystemX\Downloads\projects\Dll1\imgui_impl_win32.cpp;C:\Users\SystemX\Downloads\projects\Dll1\Dll1\x64\Release\imgui_impl_win32.obj
+C:\Users\SystemX\Downloads\projects\Dll1\imgui_tables.cpp;C:\Users\SystemX\Downloads\projects\Dll1\Dll1\x64\Release\imgui_tables.obj
+C:\Users\SystemX\Downloads\projects\Dll1\imgui_widgets.cpp;C:\Users\SystemX\Downloads\projects\Dll1\Dll1\x64\Release\imgui_widgets.obj
+C:\Users\SystemX\Downloads\projects\Dll1\ui\menu.cpp;C:\Users\SystemX\Downloads\projects\Dll1\Dll1\x64\Release\menu.obj
